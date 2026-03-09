@@ -1,0 +1,10 @@
+BOOK,b6,the hunger games,suzanne collins,2008,false,true,bahar,0
+DVD,d3,inception,2010,
+DVD,m3,time,2023,
+BOOK,b2,to kill a mockingbird,harper lee,1960,false,false,,0
+BOOK,b1,1984,george orwell,1949,false,false,,0
+DVD,d1,the godfather,1972,
+DVD,d2,titanic,1997,
+MAGAZINE,m5,forbes,2023,false,0
+MAGAZINE,m3,time,2018,false,0
+MAGAZINE,m1,national geographic,2023,false,0
